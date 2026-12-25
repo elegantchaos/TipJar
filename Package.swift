@@ -1,4 +1,4 @@
-// swift-tools-version: 6.2
+// swift-tools-version: 6.4
 
 import PackageDescription
 
@@ -23,7 +23,6 @@ let package = Package(
     .target(
       name: "TipJar",
       dependencies: [
-        .product(name: "Commands", package: "Commands"),
         .product(name: "Logger", package: "Logger"),
       ],
       swiftSettings: [
@@ -86,6 +85,7 @@ let package = Package(
         "TipJarUbiquitousStore",
         "TipJarSwiftData",
         "TipJarUI",
+        .product(name: "Commands", package: "Commands"),
       ]
     ),
   ]
