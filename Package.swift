@@ -1,4 +1,4 @@
-// swift-tools-version: 6.2
+// swift-tools-version: 6.4
 
 import PackageDescription
 
@@ -15,15 +15,14 @@ let package = Package(
     .library(name: "TipJarSwiftData", targets: ["TipJarSwiftData"]),
   ],
   dependencies: [
-    .package(url: "https://github.com/elegantchaos/Commands.git", from: "2.0.1"),
-    .package(url: "https://github.com/elegantchaos/Icons.git", from: "1.0.1"),
-    .package(url: "https://github.com/elegantchaos/Logger.git", from: "2.0.4"),
+    .package(url: "https://github.com/elegantchaos/Commands.git", from: "3.0.0"),
+    .package(url: "https://github.com/elegantchaos/Icons.git", from: "1.0.3"),
+    .package(url: "https://github.com/elegantchaos/Logger.git", from: "3.0.1"),
   ],
   targets: [
     .target(
       name: "TipJar",
       dependencies: [
-        .product(name: "Commands", package: "Commands"),
         .product(name: "Logger", package: "Logger"),
       ],
       swiftSettings: [
@@ -86,6 +85,7 @@ let package = Package(
         "TipJarUbiquitousStore",
         "TipJarSwiftData",
         "TipJarUI",
+        .product(name: "Commands", package: "Commands"),
       ]
     ),
   ]
